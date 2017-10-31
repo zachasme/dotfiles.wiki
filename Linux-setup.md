@@ -5,6 +5,7 @@
 
 ### Tools
 
+* `ssh-ident` load and remember keys
 * redshift
 
 ### Integrated gfx
