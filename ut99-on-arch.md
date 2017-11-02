@@ -3,7 +3,7 @@ Download unreal goty from gog.com
 ```
 ### DEPS
 
-pacman -Syu lib32-sdl
+pacman -Syu lib32-sdl lib32-libgl
 
 ### EXTRACT INNO
 # silent
