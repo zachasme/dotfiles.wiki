@@ -24,3 +24,7 @@ Host 35.158.93.72
 
 * Do not install any video driver, use modesetting
 
+### Best practice python package management
+
+* Install systemwide using pacman (becuase som packages will inevitably depend on a python-* package)
+* Use pipenv for projects
